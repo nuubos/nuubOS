@@ -97,7 +97,7 @@ names. Only on 64-bit consoles (`if BR2_aarch64`).
 | arqN64 | Nintendo 64 |
 | arqNDS | Nintendo DS (patch: the game's file is mapped, not copied) |
 | arqNEO | Neo Geo, Neo Geo CD |
-| arqPALM | Palm OS |
+| arqPALM | Palm OS (not offered yet: never tried) |
 | arqPCE | PC Engine / CD |
 | arqPCKT | Neo Geo Pocket, WonderSwan, Pokémon Mini |
 | arqPSX | PlayStation |

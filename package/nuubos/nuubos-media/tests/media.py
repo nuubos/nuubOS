@@ -151,7 +151,7 @@ try:
     check('crop fill = panscan', wait(lambda: 'panscan=1.0' in props()))
     pc('key', 'page_next')
     check('crop off again, forgotten', wait(lambda: props().rstrip().endswith('panscan=0.0'))
-          and 'movie.mkv' not in open(home_v + 'crop.conf').read())
+          and wait(lambda: 'movie.mkv' not in open(home_v + 'crop.conf').read()))
     pc('key', 'page_next')
     mh = users + '/' + user + '/appdata/media/'
     open(mh + 'seeks', 'w').close()
